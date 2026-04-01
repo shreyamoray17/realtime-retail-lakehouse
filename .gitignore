@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+*.egg-info/
+
+# Airflow local state (if added later)
+logs/
+airflow/airflow.db
+
+# Spark local data
+spark-warehouse/
+
+# Local data volumes (don’t commit lake data)
+data/
